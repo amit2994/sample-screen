@@ -112,6 +112,12 @@ export const sprints: Sprint[] = [
         path: '/sprint/6/story/4',
         screen_id: 'sprint6-story4-contingency-fund-report',
       },
+      {
+        id: 'story-25',
+        title: 'Transfer of Fund into Nidhi',
+        path: '/sprint/6/story/5',
+        screen_id: 'sprint6-story5-transfer-of-fund-into-nidhi',
+      },
     ],
   },
 ];

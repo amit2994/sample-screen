@@ -28,6 +28,7 @@ import HoAAdditionRequestScreen from './screens/sprint6/HoAAdditionRequestScreen
 import NidhiFundsExpenditureReportScreen from './screens/sprint6/NidhiFundsExpenditureReportScreen';
 import SchemeMappingWithNidhiFundScreen from './screens/sprint6/SchemeMappingWithNidhiFundScreen';
 import ContingencyFundReportScreen from './screens/sprint6/ContingencyFundReportScreen';
+import TransferOfFundIntoNidhi from './screens/sprint6/TransferOfFundIntoNidhi';
 
 
 export const router = createBrowserRouter([
@@ -69,6 +70,8 @@ export const router = createBrowserRouter([
       { path: 'sprint/6/story/3', element: <SchemeMappingWithNidhiFundScreen /> },
       { path: 'sprint/6/story/4', element: <ContingencyFundReportScreen /> },
       { path: 'sprint/6/contingency-fund-report', element: <ContingencyFundReportScreen /> },
+      { path: 'sprint/6/story/5', element: <TransferOfFundIntoNidhi /> },
+      { path: 'sprint/6/transfer-of-fund-into-nidhi', element: <TransferOfFundIntoNidhi /> },
       // Catch-all
 
       {
