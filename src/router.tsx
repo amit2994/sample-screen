@@ -29,6 +29,8 @@ import NidhiFundsExpenditureReportScreen from './screens/sprint6/NidhiFundsExpen
 import SchemeMappingWithNidhiFundScreen from './screens/sprint6/SchemeMappingWithNidhiFundScreen';
 import ContingencyFundReportScreen from './screens/sprint6/ContingencyFundReportScreen';
 import TransferOfFundIntoNidhi from './screens/sprint6/TransferOfFundIntoNidhi';
+import DepositAccountActivationDeactivationScreen from './screens/sprint6/DepositAccountActivationDeactivationScreen';
+import CreateNewDepositTypeScreen from './screens/sprint6/CreateNewDepositTypeScreen';
 
 
 export const router = createBrowserRouter([
@@ -72,6 +74,10 @@ export const router = createBrowserRouter([
       { path: 'sprint/6/contingency-fund-report', element: <ContingencyFundReportScreen /> },
       { path: 'sprint/6/story/5', element: <TransferOfFundIntoNidhi /> },
       { path: 'sprint/6/transfer-of-fund-into-nidhi', element: <TransferOfFundIntoNidhi /> },
+      { path: 'sprint/6/story/6', element: <DepositAccountActivationDeactivationScreen /> },
+      { path: 'sprint/6/deposit-account-activation-deactivation', element: <DepositAccountActivationDeactivationScreen /> },
+      { path: 'sprint/6/story/7', element: <CreateNewDepositTypeScreen /> },
+      { path: 'sprint/6/create-new-deposit-type', element: <CreateNewDepositTypeScreen /> },
       // Catch-all
 
       {

@@ -118,6 +118,18 @@ export const sprints: Sprint[] = [
         path: '/sprint/6/story/5',
         screen_id: 'sprint6-story5-transfer-of-fund-into-nidhi',
       },
+      {
+        id: 'story-26',
+        title: 'Deposit Account Activation / Deactivation',
+        path: '/sprint/6/story/6',
+        screen_id: 'sprint6-story6-deposit-account-activation-deactivation',
+      },
+      {
+        id: 'story-27',
+        title: 'Create New Deposit Type',
+        path: '/sprint/6/story/7',
+        screen_id: 'sprint6-story7-create-new-deposit-type',
+      },
     ],
   },
 ];
