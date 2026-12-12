@@ -470,7 +470,6 @@ export default function CreateNewDepositTypeScreen() {
               fullHoA: fullHoACombination,
               depositTypeName: depositTypeName.trim(),
               depositTypeShortName: depositTypeShortName.trim(),
-              depositTypeShortName: depositTypeShortName.trim(),
               depositTypeNameHindi: depositTypeNameHindi.trim(),
               purposeOfCreation: purposeOfCreation.trim(),
               status: 'Pending DTA Verifier',
@@ -503,7 +502,6 @@ export default function CreateNewDepositTypeScreen() {
       schemeCode,
       fullHoA: fullHoACombination,
       depositTypeName: depositTypeName.trim(),
-      depositTypeShortName: depositTypeShortName.trim(),
       depositTypeShortName: depositTypeShortName.trim(),
       depositTypeNameHindi: depositTypeNameHindi.trim(),
       purposeOfCreation: purposeOfCreation.trim(),
@@ -1043,27 +1041,6 @@ export default function CreateNewDepositTypeScreen() {
 
                 {/* Row 4: Deposit Type Short Name & Purpose of Creation */}
                 <div className="cdt-grid-2">
-                  <div className="cdt-field">
-                    <label className="cdt-label" htmlFor="cdt-type-short-name">
-                      Deposit Type Short Name
-                    </label>
-                    <input
-                      id="cdt-type-short-name"
-                      type="text"
-                      maxLength={20}
-                      className="cdt-input cdt-mono"
-                      placeholder="Auto-filled from English name or enter manually"
-                      value={depositTypeShortName}
-                      onChange={(e) => {
-                        const nextVal = e.target.value;
-                        setDepositTypeShortName(nextVal);
-                        setIsShortNameManuallyEdited(
-                          nextVal.length > 0 || depositTypeName.trim().length > 0
-                        );
-                      }}
-                    />
-                  </div>
-
                   <div className="cdt-field">
                     <label className="cdt-label" htmlFor="cdt-type-short-name">
                       Deposit Type Short Name
